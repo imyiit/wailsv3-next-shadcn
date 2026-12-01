@@ -15,10 +15,7 @@ export default function Home() {
   }, []);
 
   return (
-    <main
-      className="mx-auto flex min-h-screen max-w-3xl w-full flex-col gap-6 
-    p-2 bg-background"
-    >
+    <main className="flex min-h-screen max-w-3xl w-full flex-col gap-6 p-2 bg-background">
       {time}
     </main>
   );
